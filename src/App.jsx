@@ -241,15 +241,15 @@ export default function App() {
                 </div>
 
                 <div className="group/item">
-                  <div className="text-xs font-mono text-emerald-400/90 mb-0.5">02 // RUNTIMES & LANGUAGES</div>
-                  <div className="text-sm font-semibold text-white">C# (.NET / ASP.NET) & Java</div>
-                  <p className="text-xs text-zinc-400 mt-0.5">Strongly typed enterprise runtimes, concurrent pipelines.</p>
+                  <div className="text-xs font-mono text-emerald-400/90 mb-0.5">02 // RUNTIMES & FRAMEWORKS</div>
+                  <div className="text-sm font-semibold text-white">C# (.NET 9 / ASP.NET) & Java 21</div>
+                  <p className="text-xs text-zinc-400 mt-0.5">Spring Boot 3, SignalR, strongly typed enterprise backends.</p>
                 </div>
 
                 <div className="group/item">
                   <div className="text-xs font-mono text-emerald-400/90 mb-0.5">03 // DATA INTEGRITY</div>
-                  <div className="text-sm font-semibold text-white">Relational DBs & EF Core</div>
-                  <p className="text-xs text-zinc-400 mt-0.5">ACID compliance, schema migrations, structured queries.</p>
+                  <div className="text-sm font-semibold text-white">PostgreSQL / PostGIS & EF Core</div>
+                  <p className="text-xs text-zinc-400 mt-0.5">ACID transactions, spatial queries, schema migrations.</p>
                 </div>
 
                 <div className="group/item">
@@ -388,22 +388,22 @@ export default function App() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             
-            {/* Project 1: Enterprise CRUD System */}
+            {/* Project 1: tunnelbana3d */}
             <div className="p-6 sm:p-7 rounded-2xl bg-[#121417]/90 border border-zinc-800/80 hover:border-zinc-700 transition-colors duration-150 flex flex-col justify-between group">
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400" />
                     <span className="font-mono text-xs text-emerald-400 font-medium">
-                      Fullstack / ASP.NET Core
+                      Backend & Real-time / .NET 9
                     </span>
                   </div>
                   <a
-                    href="https://github.com/IvanK-9/RazorPagesCrud"
+                    href="https://github.com/IvanK-9/tunnelbana3d"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-zinc-400 hover:text-white p-1 rounded transition-colors duration-150 inline-flex items-center gap-1 text-xs font-mono"
-                    aria-label="View Enterprise CRUD System repository"
+                    aria-label="View tunnelbana3d repository"
                   >
                     <Github className="w-3.5 h-3.5" />
                     <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
@@ -411,11 +411,11 @@ export default function App() {
                 </div>
 
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-150">
-                  Enterprise CRUD System
+                  Tunnelbana 3D
                 </h3>
 
                 <p className="text-sm text-zinc-300 leading-relaxed mb-5">
-                  A structured web application leveraging ASP.NET Core for robust enterprise data lifecycle management. Implements strict data validation pipelines, decoupled controller actions, and database synchronization via Entity Framework Core.
+                  3D-map and real-time transit backend for the Stockholm metro network. Combines a .NET 9 backend with spatial PostGIS queries and SignalR WebSocket streams feeding an interactive React Three Fiber client.
                 </p>
 
                 {/* Technical Specifications */}
@@ -425,20 +425,20 @@ export default function App() {
                   </div>
                   <div className="grid grid-cols-2 gap-2 text-xs font-mono">
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>MVC Pattern</span>
+                      <Server className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>C# / .NET 9</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
                       <Database className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>EF Core + SQLite</span>
+                      <span>PostGIS Spatial</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
-                      <ShieldCheck className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>Model Validation</span>
+                      <Terminal className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>SignalR Streams</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
-                      <GitBranch className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>Clean Schema</span>
+                      <Layers className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>R3F 3D Client</span>
                     </div>
                   </div>
                 </div>
@@ -446,7 +446,7 @@ export default function App() {
 
               <div className="pt-4 border-t border-zinc-800/70 flex items-center justify-between">
                 <div className="flex flex-wrap gap-1.5">
-                  {['ASP.NET Core', 'EF Core', 'SQLite', 'MVC'].map((badge) => (
+                  {['.NET 9', 'PostGIS', 'SignalR', 'R3F'].map((badge) => (
                     <span
                       key={badge}
                       className="px-2 py-0.5 rounded text-xs font-mono bg-zinc-900 border border-zinc-800 text-zinc-400"
@@ -456,7 +456,7 @@ export default function App() {
                   ))}
                 </div>
                 <a
-                  href="https://github.com/IvanK-9/RazorPagesCrud"
+                  href="https://github.com/IvanK-9/tunnelbana3d"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-mono text-zinc-400 hover:text-white transition-colors duration-150"
@@ -467,22 +467,22 @@ export default function App() {
               </div>
             </div>
 
-            {/* Project 2: PhotoManager (Gear & Shoot Manager) */}
+            {/* Project 2: mini-bank */}
             <div className="p-6 sm:p-7 rounded-2xl bg-[#121417]/90 border border-zinc-800/80 hover:border-zinc-700 transition-colors duration-150 flex flex-col justify-between group">
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-400" />
                     <span className="font-mono text-xs text-emerald-400 font-medium">
-                      Backend / Java
+                      Backend API / Java 21
                     </span>
                   </div>
                   <a
-                    href="https://github.com/IvanK-9/IvanKozyrev-JavaProgramming-PhotoManager"
+                    href="https://github.com/IvanK-9/mini-bank"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-zinc-400 hover:text-white p-1 rounded transition-colors duration-150 inline-flex items-center gap-1 text-xs font-mono"
-                    aria-label="View PhotoManager repository"
+                    aria-label="View mini-bank repository"
                   >
                     <Github className="w-3.5 h-3.5" />
                     <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
@@ -490,11 +490,11 @@ export default function App() {
                 </div>
 
                 <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-150">
-                  PhotoManager (Gear & Shoot Manager)
+                  Mini-Bank REST API
                 </h3>
 
                 <p className="text-sm text-zinc-300 leading-relaxed mb-5">
-                  An inventory and session management backend engineered in pure Java. Designed with a strong emphasis on Object-Oriented Design principles, decoupling core domain models and business services from the underlying file I/O persistence.
+                  Transactional banking REST API engineered with Java 21 and Spring Boot 3. Handles account lifecycles, atomic fund transfers, and relational persistence in PostgreSQL with strict domain validation.
                 </p>
 
                 {/* Technical Specifications */}
@@ -505,19 +505,19 @@ export default function App() {
                   <div className="grid grid-cols-2 gap-2 text-xs font-mono">
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
                       <Code2 className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>OO Design</span>
+                      <span>Java 21</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
                       <Server className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>Business Logic Layer</span>
+                      <span>Spring Boot 3</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
                       <Database className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>File I/O Streams</span>
+                      <span>PostgreSQL</span>
                     </div>
                     <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
-                      <Layers className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-                      <span>Inventory Domain</span>
+                      <ShieldCheck className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>ACID Transfers</span>
                     </div>
                   </div>
                 </div>
@@ -525,7 +525,7 @@ export default function App() {
 
               <div className="pt-4 border-t border-zinc-800/70 flex items-center justify-between">
                 <div className="flex flex-wrap gap-1.5">
-                  {['Java', 'OO Architecture', 'File I/O', 'Inventory System'].map((badge) => (
+                  {['Java 21', 'Spring Boot 3', 'PostgreSQL', 'REST API'].map((badge) => (
                     <span
                       key={badge}
                       className="px-2 py-0.5 rounded text-xs font-mono bg-zinc-900 border border-zinc-800 text-zinc-400"
@@ -535,7 +535,165 @@ export default function App() {
                   ))}
                 </div>
                 <a
-                  href="https://github.com/IvanK-9/IvanKozyrev-JavaProgramming-PhotoManager"
+                  href="https://github.com/IvanK-9/mini-bank"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-mono text-zinc-400 hover:text-white transition-colors duration-150"
+                >
+                  <span>Source</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
+              </div>
+            </div>
+
+            {/* Project 3: testAR3na */}
+            <div className="p-6 sm:p-7 rounded-2xl bg-[#121417]/90 border border-zinc-800/80 hover:border-zinc-700 transition-colors duration-150 flex flex-col justify-between group">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <div className="flex items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400" />
+                    <span className="font-mono text-xs text-emerald-400 font-medium">
+                      Engineering Tooling / Python
+                    </span>
+                  </div>
+                  <a
+                    href="https://github.com/IvanK-9/testAR3na"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-zinc-400 hover:text-white p-1 rounded transition-colors duration-150 inline-flex items-center gap-1 text-xs font-mono"
+                    aria-label="View testAR3na repository"
+                  >
+                    <Github className="w-3.5 h-3.5" />
+                    <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
+                  </a>
+                </div>
+
+                <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-150">
+                  testAR3na (Quality Gate)
+                </h3>
+
+                <p className="text-sm text-zinc-300 leading-relaxed mb-5">
+                  Zero-dependency Python Quality Gate toolkit for automated pre-completion verification. Detects project manifests and enforces syntax, type, linter, and test-suite checks before release.
+                </p>
+
+                {/* Technical Specifications */}
+                <div className="space-y-2 mb-6">
+                  <div className="text-xs font-mono text-zinc-400 uppercase tracking-wider mb-1">
+                    System Highlights
+                  </div>
+                  <div className="grid grid-cols-2 gap-2 text-xs font-mono">
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <ShieldCheck className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>Quality Gate</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <Terminal className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>Python stdlib</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <Cpu className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>Auto-Detection</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <GitBranch className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>CI-Ready Exit Codes</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-4 border-t border-zinc-800/70 flex items-center justify-between">
+                <div className="flex flex-wrap gap-1.5">
+                  {['Python', 'CLI', 'Quality Gate', 'Automation'].map((badge) => (
+                    <span
+                      key={badge}
+                      className="px-2 py-0.5 rounded text-xs font-mono bg-zinc-900 border border-zinc-800 text-zinc-400"
+                    >
+                      {badge}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href="https://github.com/IvanK-9/testAR3na"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-mono text-zinc-400 hover:text-white transition-colors duration-150"
+                >
+                  <span>Source</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
+              </div>
+            </div>
+
+            {/* Project 4: ivans-photo-archive */}
+            <div className="p-6 sm:p-7 rounded-2xl bg-[#121417]/90 border border-zinc-800/80 hover:border-zinc-700 transition-colors duration-150 flex flex-col justify-between group">
+              <div>
+                <div className="flex items-center justify-between mb-3">
+                  <div className="flex items-center gap-2">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400" />
+                    <span className="font-mono text-xs text-emerald-400 font-medium">
+                      Systems & Data / Python
+                    </span>
+                  </div>
+                  <a
+                    href="https://github.com/IvanK-9/ivans-photo-archive"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-zinc-400 hover:text-white p-1 rounded transition-colors duration-150 inline-flex items-center gap-1 text-xs font-mono"
+                    aria-label="View ivans-photo-archive repository"
+                  >
+                    <Github className="w-3.5 h-3.5" />
+                    <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-150" />
+                  </a>
+                </div>
+
+                <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors duration-150">
+                  3.7 TB Photo Archive Engine
+                </h3>
+
+                <p className="text-sm text-zinc-300 leading-relaxed mb-5">
+                  Architecture, methodology, and tooling for safely indexing and deduplicating a 3.7 TB photo archive. Uses NTFS MFT metadata scanning for zero-disk-load verification and deterministic recovery.
+                </p>
+
+                {/* Technical Specifications */}
+                <div className="space-y-2 mb-6">
+                  <div className="text-xs font-mono text-zinc-400 uppercase tracking-wider mb-1">
+                    System Highlights
+                  </div>
+                  <div className="grid grid-cols-2 gap-2 text-xs font-mono">
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <Database className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>NTFS MFT Index</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <ShieldCheck className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>Zero-Disk-Load</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <Code2 className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>Hash Verification</span>
+                    </div>
+                    <div className="p-2 rounded bg-zinc-900/60 border border-zinc-800/80 text-zinc-300 flex items-center gap-1.5">
+                      <Layers className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+                      <span>3.7 TB Scale</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-4 border-t border-zinc-800/70 flex items-center justify-between">
+                <div className="flex flex-wrap gap-1.5">
+                  {['Python', 'NTFS MFT', 'Data Integrity', 'Systems'].map((badge) => (
+                    <span
+                      key={badge}
+                      className="px-2 py-0.5 rounded text-xs font-mono bg-zinc-900 border border-zinc-800 text-zinc-400"
+                    >
+                      {badge}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href="https://github.com/IvanK-9/ivans-photo-archive"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-mono text-zinc-400 hover:text-white transition-colors duration-150"
