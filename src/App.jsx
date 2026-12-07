@@ -32,7 +32,7 @@ const CONTENT = {
       vibe: '/vibe',
     },
     hero: {
-      status: 'Available for LIA / Internship 2027 (Stockholm / Hybrid)',
+      status: 'LIA / Backend Developer Intern @ Refina (Stockholm / Hybrid)',
       name: 'Ivan Kozyrev',
       title: 'Backend & Enterprise Software Developer',
       description:
@@ -74,15 +74,26 @@ const CONTENT = {
       sectionLabel: 'EXPERIENCE & INDUSTRIAL BACKGROUND',
       cards: [
         {
+          period: 'CURRENT // LIA',
+          badge: 'INTERNSHIP',
+          role: 'Backend Developer Intern (LIA)',
+          org: 'Refina',
+          place: 'Stockholm / Hybrid',
+          focus: 'Focus: Backend services, APIs, relational databases, production workflows',
+          desc: 'Currently completing LIA internship at Refina. Contributing to backend development, clean architecture, data handling, and collaborative engineering workflows in a production environment.',
+          tags: ['LIA', 'Backend', 'Clean Architecture', 'APIs', 'Databases', 'Git Workflows'],
+          isCurrent: true,
+        },
+        {
           period: '2025 — PRESENT',
-          badge: 'TRAINEESHIP',
+          badge: 'EDUCATION / TRAINEESHIP',
           role: 'Backend Development Trainee',
           org: 'Utbildning Nord',
           place: 'Övertorneå / Sweden',
           focus: 'Focus: C#, ASP.NET Core, SQL, Java',
           desc: 'Building full-cycle apps, Git workflows, database migrations. Developing end-to-end enterprise solutions with structured validation, clean architecture layers, and relational schema management.',
           tags: ['C#', 'ASP.NET Core', 'SQL', 'Java', 'Database Migrations', 'Git Workflows', 'Clean Architecture'],
-          isCurrent: true,
+          isCurrent: false,
         },
         {
           period: 'PREVIOUS',
@@ -213,7 +224,7 @@ const CONTENT = {
       vibe: '/интересы',
     },
     hero: {
-      status: 'Открыт к LIA / стажировке в 2027 году (Стокгольм / Гибрид)',
+      status: 'На практике (LIA) в Refina • Стокгольм / Гибрид',
       name: 'Иван Козырев',
       title: 'Backend & Enterprise Software Developer',
       description:
@@ -255,6 +266,17 @@ const CONTENT = {
       sectionLabel: 'ОПЫТ И ПРОМЫШЛЕННЫЙ БЭКГРАУНД',
       cards: [
         {
+          period: 'СЕЙЧАС // LIA',
+          badge: 'ПРАКТИКА',
+          role: 'Backend Developer Intern (LIA)',
+          org: 'Refina',
+          place: 'Стокгольм / Гибрид',
+          focus: 'Фокус: бэкенд-сервисы, API, реляционные БД, продакшн-процессы',
+          desc: 'Прохожу практику (LIA) в Refina. Участвую в разработке и поддержке бэкенд-сервисов, работе с данными, API и командных инженерных процессах.',
+          tags: ['LIA', 'Backend', 'Clean Architecture', 'APIs', 'Базы данных', 'Git Workflows'],
+          isCurrent: true,
+        },
+        {
           period: '2025 — НАСТОЯЩЕЕ ВРЕМЯ',
           badge: 'ОБУЧЕНИЕ / СТАЖИРОВКА',
           role: 'Backend Development Trainee',
@@ -263,7 +285,7 @@ const CONTENT = {
           focus: 'Фокус: C#, ASP.NET Core, SQL, Java',
           desc: 'Разработка full-cycle приложений, Git-воркфлоу и миграции БД. Создание enterprise-решений со строгой валидацией, слоями чистой архитектуры и управлением реляционными схемами.',
           tags: ['C#', 'ASP.NET Core', 'SQL', 'Java', 'Миграции БД', 'Git Workflows', 'Clean Architecture'],
-          isCurrent: true,
+          isCurrent: false,
         },
         {
           period: 'РАНЕЕ',
